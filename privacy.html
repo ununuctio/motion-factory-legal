@@ -91,13 +91,13 @@
   <main>
     <div class="brand">Motion Factory · Publisher</div>
     <h1>Política de Privacidad</h1>
-    <p class="meta">Última actualización: 25 de noviembre de 2026 · Aplicación: Motion Factory Publisher</p>
+    <p class="meta">Última actualización: 2 de diciembre de 2026 · Aplicación: Motion Factory Publisher</p>
 
     <h2>1. Naturaleza y alcance de la aplicación</h2>
     <p>
       <strong>Motion Factory Publisher</strong> es una herramienta privada de escritorio y operación local
       utilizada exclusivamente por su titular para administrar, programar y publicar contenido audiovisual
-      propio en páginas de Facebook y cuentas profesionales de Instagram pertenecientes a su propio
+      propio en canales de YouTube, páginas de Facebook y cuentas profesionales de Instagram pertenecientes a su propio
       portafolio empresarial. La aplicación no está abierta al público general, no registra usuarios
       externos ni comercializa servicios a terceros.
     </p>
@@ -111,7 +111,7 @@
       <li>Metadatos editoriales y de publicación necesarios para enviar o programar videos propios (títulos, descripciones, hashtags, declaración de contenido generado con IA, identificadores remotos y enlaces permanentes).</li>
     </ul>
 
-    <h2>3. Almacenamiento local cifrado y cero servidores de terceros</h2>
+    <h2>2.1. Google y YouTube</h2><p>La aplicación utiliza YouTube API Services y OAuth 2.0 de Google. Consulta identificadores de canales autorizados, permisos, identificadores y metadatos de videos, estados de visibilidad, procesamiento y programación. Utiliza estos datos únicamente para identificar el canal, subir contenido propio, programarlo, consultar resultados y evitar duplicados. Los permisos solicitados incluyen <code>youtube.upload</code>, <code>youtube.readonly</code> y, cuando el titular autoriza la gestión de videos existentes, <code>youtube.force-ssl</code>.</p><p>Los tokens OAuth se emplean para autenticar las solicitudes y renovar el acceso autorizado. Los archivos y metadatos editoriales se transmiten a Google mediante HTTPS cuando el titular autoriza la operación. No se utilizan datos de Google para publicidad, venta de datos ni entrenamiento de modelos de IA. El tratamiento de datos de Google se rige por la <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, incluidos sus requisitos de uso limitado. Consulta también la <a href="https://policies.google.com/privacy">política de privacidad de Google</a>.</p><h2>3. Almacenamiento local cifrado y cero servidores de terceros</h2>
     <p>
       Motion Factory Publisher ejecuta su servidor únicamente en <code>localhost</code> dentro del equipo
       del titular. No opera servidores propios en la nube ni utiliza bases de datos remotas de terceros:
@@ -121,7 +121,7 @@
       <li>Los borradores editoriales, colas locales de programación y registros técnicos de eventos se guardan localmente en SQLite (sin tokens ni secretos).</li>
       <li>Los archivos de video se transfieren directamente desde el equipo del titular hacia los servidores oficiales de Meta (<code>graph.facebook.com</code> y <code>rupload.facebook.com</code>) mediante HTTPS.</li>
     </ul>
-    <p>No vendemos, alquilamos, cedemos ni compartimos datos con terceros.</p>
+    <p>No vendemos ni alquilamos datos. Los datos necesarios para las operaciones autorizadas se transmiten a las plataformas correspondientes. La integración de YouTube conserva credenciales y registros de autorización localmente; no deben incluirse en repositorios ni carpetas sincronizadas. Los registros de API deben revisarse, actualizarse o eliminarse conforme a los plazos aplicables de YouTube.</p>
 
     <h2>4. Revocación de permisos vs. eliminación de datos locales</h2>
     <p>El software distingue dos acciones independientes y complementarias:</p>
@@ -140,14 +140,14 @@
       </li>
     </ul>
 
-    <h2>5. Contacto</h2>
+    <h2>4.1. Revocación y eliminación de datos de Google</h2><p>El titular puede desconectar el canal desde Publisher y revocar su acceso en <a href="https://security.google.com/settings/security/permissions">las conexiones de seguridad de Google</a>. Para solicitar la eliminación de datos locales asociados, consultar <a href="./data-deletion.html">las instrucciones de eliminación</a> o escribir al contacto indicado abajo. Las solicitudes de eliminación de datos de YouTube almacenados por la aplicación se atenderán dentro de los plazos exigidos por sus políticas y, como máximo, en 30 días, o antes cuando corresponda. Eliminar los datos locales no elimina videos ni otros datos almacenados en YouTube.</p><h2>5. Contacto</h2>
     <p>
       Para consultas sobre privacidad o ejercicio de derechos sobre los datos tratados por esta aplicación,
       contacta al titular en: <a href="mailto:hola@weurld.tv"><strong>hola@weurld.tv</strong></a>.
     </p>
 
     <footer>
-      <span>Motion Factory Publisher · Herramienta privada de uso propio</span>
+      <a href="./index.html">Inicio</a><a href="./terms.html">Condiciones del servicio</a>
       <a href="./data-deletion.html">Instrucciones de Eliminación de Datos</a>
     </footer>
   </main>
